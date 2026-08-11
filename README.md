@@ -1,2 +1,24 @@
-# auto-ml
-auto ml model train/report
+# xyf-automodel
+
+自动化建模
+
+1. 样本（sample）选取：
+剔除不清晰的样本
+根据业务需求确定变量
+
+
+2. 变量（feature）筛选条件：
+（1）iv值，缺失率，集中度
+（2）重要性
+（3）相关性>0.7，方差膨胀因子<2
+（4）稳定性(可在训练后计算筛选)
+
+
+3. 模型训练（training）：
+
+
+4. 模型评价（evaluation）：
+ks
+auc
+psi
+分时间段，渠道，客群不同维度进行分析
